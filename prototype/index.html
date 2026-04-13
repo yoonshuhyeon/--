@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ARCHIVE</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app" id="app">
+      <header class="top">
+        <div class="mark" aria-hidden="true">
+          <span class="mark__dot"></span>
+          <span class="mark__ring"></span>
+        </div>
+        <div class="top__meta">
+          <div class="top__line">
+            <span class="mono" id="sealId">—</span>
+          </div>
+          <div class="top__line">
+            <span class="mono" id="status">—</span>
+          </div>
+        </div>
+        <button class="ghost" id="reset" type="button" title="reset" aria-label="reset">⟲</button>
+      </header>
+
+      <section class="stage" aria-label="stage">
+        <div class="grid" id="grid" aria-label="specimens"></div>
+
+        <aside class="panel" aria-label="panel">
+          <div class="panel__block">
+            <div class="panel__row">
+              <div class="pill mono" id="queue">Q —</div>
+              <div class="pill mono" id="harm">X —</div>
+            </div>
+            <div class="panel__row">
+              <div class="pill mono" id="certainty">C —</div>
+              <div class="pill mono" id="locked">L —</div>
+            </div>
+          </div>
+
+          <div class="panel__block">
+            <div class="stamps" role="group" aria-label="stamps">
+              <button class="stamp" id="stampA" type="button" aria-label="seal-a">
+                <span class="stamp__icon">■</span>
+              </button>
+              <button class="stamp" id="stampB" type="button" aria-label="seal-b">
+                <span class="stamp__icon">□</span>
+              </button>
+              <button class="stamp stamp--authority" id="stampAuth" type="button" aria-label="authority" disabled>
+                <span class="stamp__icon">⬢</span>
+              </button>
+            </div>
+            <div class="hint mono" id="hint">—</div>
+          </div>
+
+          <div class="panel__block panel__block--log">
+            <div class="log" id="log" aria-label="log"></div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="end" id="end" hidden aria-label="end">
+        <div class="end__card">
+          <div class="end__seal mono" id="endSeal">—</div>
+          <div class="end__grid" aria-hidden="true" id="endGrid"></div>
+          <div class="end__mono mono" id="endLine">—</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

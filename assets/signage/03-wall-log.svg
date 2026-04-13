@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="420mm" viewBox="0 0 297 420">
+  <rect x="0" y="0" width="297" height="420" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="1.2">
+    <rect x="32" y="34" width="233" height="352" rx="14"/>
+    <g opacity="0.18">
+      <path d="M32 70 H265"/>
+      <path d="M32 96 H265"/>
+      <path d="M32 122 H265"/>
+      <path d="M32 148 H265"/>
+      <path d="M32 174 H265"/>
+      <path d="M32 200 H265"/>
+      <path d="M32 226 H265"/>
+      <path d="M32 252 H265"/>
+      <path d="M32 278 H265"/>
+      <path d="M32 304 H265"/>
+      <path d="M32 330 H265"/>
+      <path d="M32 356 H265"/>
+    </g>
+
+    <g opacity="0.95">
+      <circle cx="66" cy="62" r="10"/>
+      <circle cx="66" cy="62" r="4" fill="#000"/>
+      <text x="88" y="67" font-size="14" fill="#000" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">SEAL ID</text>
+    </g>
+  </g>
+  <g fill="#000" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">
+    <text x="148.5" y="404" font-size="12" text-anchor="middle" letter-spacing="1">LOG</text>
+  </g>
+</svg>
